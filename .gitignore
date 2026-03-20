@@ -1,0 +1,42 @@
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# === Virtual Environment ===
+.venv/
+venv/
+
+# === IDE ===
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# === OS ===
+.DS_Store
+Thumbs.db
+
+# === Model & Serialized Files ===
+*.pt
+*.pth
+*.h5
+*.hdf5
+*.onnx
+*.pkl
+
+# === Data ===
+data/
+
+# === Generated Images (reproducible from code) ===
+*.png
+*.jpg
+*.jpeg
+
+# === Secrets ===
+.env
+*.pem
+*.key
